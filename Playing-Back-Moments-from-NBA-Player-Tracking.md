@@ -1,0 +1,1 @@
+NBA is releasing player tracking data at [stats.nba.com](http://stats.nba.com/tracking/#!/player/)
